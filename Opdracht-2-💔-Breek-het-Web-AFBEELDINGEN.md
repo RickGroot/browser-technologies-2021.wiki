@@ -9,3 +9,6 @@ Afbeeldingen zie je vaak ter versterking van een tekst. Dit gebeurt vooral veel 
 Ook heb je de afbeeldingen die zich meer richten op het design. Denk hierbij aan thumbnails van artikelen en video's of headers en achtergrond afbeeldingen van een webpagina. Deze afbeeldingen bevatten over het algemeen geen **alt** tag en zijn dus makkelijker weg te halen.
 
 ## Gebroken afbeeldingen
+| ![Deuternopia][deu1] | ![Deuternopia][deu2] | ![Protanopia][pro1] | ![Protanopia][pro2] |
+|:---:|:---:|:---:|:---:|
+| Deuternopia | Deuternopia | Protanopia | Protanopia |
