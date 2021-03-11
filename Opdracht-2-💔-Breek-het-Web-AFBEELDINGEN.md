@@ -9,6 +9,19 @@ Afbeeldingen zie je vaak ter versterking van een tekst. Dit gebeurt vooral veel 
 Ook heb je de afbeeldingen die zich meer richten op het design. Denk hierbij aan thumbnails van artikelen en video's of headers en achtergrond afbeeldingen van een webpagina. Deze afbeeldingen bevatten over het algemeen geen **alt** tag en zijn dus makkelijker weg te halen.
 
 ## Gebroken afbeeldingen
-| ![Deuternopia][deu1] | ![Deuternopia][deu2] | ![Protanopia][pro1] | ![Protanopia][pro2] |
+| ![Disabled images][img1] | ![Disabled images][img2] | ![Disabled images][img3] | ![Disabled images][img4] |
 |:---:|:---:|:---:|:---:|
-| Deuternopia | Deuternopia | Protanopia | Protanopia |
+| ![Disabled images][img5] | ![Disabled images][img6] | ![Disabled images][img7] | ![Disabled images][img8] |
+
+## Wat is ertegen te doen?
+Tegen het feit dat er geen images meer op je website staan is niet zo veel te doen, want die zijn nu eenmaal uitgeschakeld. Waar je wel aandacht aan moet besteden is layout. Zorg ervoor dat de pagina niet instort zonder images, de pagina moet gewoon blijven werken. Ook zijn fallbacks handig, je kunt namelijk ook via CSS een background-color meegeven. Wanneer er dan geen image is neemt die kleur het over, waardoor er nog steeds een soort van opvulling is en de tekst eventueel leesbaar blijft door een contrast met de achtergrondkleur.
+
+
+[img1]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img1.jpg?raw=true "Disabled images"
+[img2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img2.jpg?raw=true "Disabled images"
+[img3]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img3.jpg?raw=true "Disabled images"
+[img4]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img4.jpg?raw=true "Disabled images"
+[img5]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img5.jpg?raw=true "Disabled images"
+[img6]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img6.jpg?raw=true "Disabled images"
+[img7]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img7.jpg?raw=true "Disabled images"
+[img8]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/img8.jpg?raw=true "Disabled images"
