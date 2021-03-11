@@ -8,17 +8,26 @@ Het eerste onderwerp wat ik heb getest zijn de kleuren van een pagina. Wat is de
 
 Mensen met een van deze soorten kleurenblindheid zien geen of weinig verschil tussen groen en rood. Dit zorgt vaak niet voor grote problemen, maar zodra er een "goede" en "slechte" kant ergen met kleur word weergeven wordt het voor deze mensen lastig. 
 
-| ![Deuternopia][deu1] | ![Deuternopia][deu2] | ![Protanopia][pro1] | ![Protanopia][pro] |
+| ![Deuternopia][deu1] | ![Deuternopia][deu2] | ![Protanopia][pro1] | ![Protanopia][pro2] |
 |:---:|:---:|:---:|:---:|
 | Deuternopia | Deuternopia | Protanopia | Protanopia |
 
 ### Blauw geel
 * Tritanopia, ziet geen verschil tussen blauw en groen, en geel en rood.
 
+| ![Tritanopia][tri1] | ![Tritanopia][tri2] |
+|:---:|:---:|
+| Tritanopia | Tritanopia |
+
 ### Volledig
 * Achromatopsia, helemaal geen kleuren
 
 Wanneer een website bezoeker helemaal geen kleuren ziet is dit beter op te vangen als bij andere kleurenblindheden. Hierbij is het vooral belangrijk dat het contrast tussen achtergronden en teksten goed genoeg is. Wanneer dit niet het geval is zijn teksten niet goed meer te lezen en is dit niet fijn voor de gebruiker.
+
+| ![Achromatopsia][ach1] | ![Achromatopsia][ach2] |
+|:---:|:---:|
+| Achromatopsia | Achromatopsia |
+
 
 ## Wat kan je ertegen toen?
 ### Testen testen testen...   
@@ -38,6 +47,12 @@ Geef goede en foute onderwerpen/onderdelen in je site niet alleen weer met een k
 [deu2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/deu2.jpg?raw=true "Deuternopia"
 [pro1]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/pro1.jpg?raw=true "Protanopia"
 [pro2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/pro2.jpg?raw=true "Protanopia"
+
+[tri1]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/tri1.jpg?raw=true "Tritanopia"
+[tri2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/tri2.jpg?raw=true "Tritanopia"
+
+[ach1]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/ach1.jpg?raw=true "Achromatopsia"
+[ach2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/ach2.jpg?raw=true "Achromatopsia"
 
 [btn1]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/btn1.jpg?raw=true "Button 1"
 [btn2]: https://github.com/rickgroot/browser-technologies-2021/blob/main/assets/assignment2/btn2.jpg?raw=true "Button 2"
