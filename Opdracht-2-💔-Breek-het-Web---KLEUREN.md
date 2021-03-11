@@ -15,6 +15,8 @@ Mensen met een van deze soorten kleurenblindheid zien geen of weinig verschil tu
 ### Blauw geel
 * Tritanopia, ziet geen verschil tussen blauw en groen, en geel en rood.
 
+Met deze soort kleurenblindheid krijgt alles blauwe en rode tinten. Groen wordt meer blauw en geel meer oranje. Met deze soort is het dus handig om rekening te houden met deze kleurencombinaties. Vermijd een  groene tekst met een blauwe achtergrond etc.
+
 | ![Tritanopia][tri1] | ![Tritanopia][tri2] |
 |:---:|:---:|
 | Tritanopia | Tritanopia |
