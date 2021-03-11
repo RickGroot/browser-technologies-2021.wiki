@@ -33,12 +33,15 @@ Wanneer een website bezoeker helemaal geen kleuren ziet is dit beter op te vange
 ### Testen testen testen...   
 Chrome heeft van zichzelf in de dev tools, onder meer tools, een kopje "Rendering" staan. Deze opties worden vaak gebruikt om print styles en dark modes uit te testen, maar het bevat ook een vision kopje. Hierbij zijn hierboven genoemde kleurenblindheden in te stellen en zie je de site op deze manier. Zo is het voor een dev mogelijk om te kijken of een website toegankelijk is voor mensen met kleurenblindheid.
 
+### Genoeg contrast
+Omdat kleuren anders over kunnen komen bij andere mensen is het handig om je contrast hoog te houden. De kleuren kunnen namelijk veranderen maar het contrast blijft veelal hetzelfde. Op deze manier blijft tekst heel lang leesbaar en is je website dus meer toegankelijk.
+
 ### Rode en groene buttons
 Geef goede en foute onderwerpen/onderdelen in je site niet alleen weer met een kleur. Gebruik buttons met content erin, ja of nee, samen met een groene en rode kleur. Op deze manier zijn de knoppen voor ons duidelijk door de kleur en content, maar ook voor kleurenblinden door de content van het element. Ook is het mogelijk om de intensiteit van de kleur aan te passen waardoor de helderheid bij kleurenblinden over kan komen als een indicatie zoals het voorbeeld hieronder.
 
 | ![button 1][btn1] | ![button 2][btn2] |
 |:-----------------------:|:-----------------------------------:|
-| Normale vision | Deuternopia |
+| Normale kleuren | Deuternopia |
 
 
 
