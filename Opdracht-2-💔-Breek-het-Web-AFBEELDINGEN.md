@@ -3,10 +3,10 @@ Iedere website bevat wel een aantal afbeeldingen. Het voegt vaak iets toe aan de
 
 ## Soorten afbeeldingen
 ### Content aanvullers
-Afbeeldingen zie je vaak ter versterking van een tekst. Dit gebeurt vooral veel bij artikelen en wetenschappelijke stukken. De afbeeldingen hier hebben echt een waarde en deze wil je als gebruiker vaak alsnog op de pagina hebben staan. Deze afbeeldingen bevatten vaak een **alt** tag, en deze kan je filteren met bepaalde functies voor het uitschakelen van images.
+Afbeeldingen zie je vaak ter versterking van een tekst. Dit gebeurt vooral veel bij artikelen en wetenschappelijke stukken. De afbeeldingen hier hebben echt een waarde en deze wil je als gebruiker vaak alsnog op de pagina hebben staan. Deze afbeeldingen bevatten vaak een **alt** tag.
 
 ### Design afmakers
-Ook heb je de afbeeldingen die zich meer richten op het design. Denk hierbij aan thumbnails van artikelen en video's of headers en achtergrond afbeeldingen van een webpagina. Deze afbeeldingen bevatten over het algemeen geen **alt** tag en zijn dus makkelijker weg te halen.
+Ook heb je de afbeeldingen die zich meer richten op het design. Denk hierbij aan thumbnails van artikelen en video's of headers en achtergrond afbeeldingen van een webpagina. Deze afbeeldingen bevatten over het algemeen geen **alt** tag.
 
 ## Gebroken afbeeldingen
 | ![Disabled images][img1] | ![Disabled images][img2] | ![Disabled images][img3] | ![Disabled images][img4] |
